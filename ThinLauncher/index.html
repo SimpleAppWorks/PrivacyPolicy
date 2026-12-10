@@ -147,8 +147,8 @@
 <header class="hero">
   <div class="inner">
     <h1>Privacy Policy &amp; Terms and Conditions</h1>
-    <p class="meta">Thin Launcher · Last updated: November 14, 2026</p>
-    <p class="meta">Simple App Works Ltd · Developer: Vathirajan.v · Governing jurisdiction: India</p>
+    <p class="meta">Thin Launcher · Last updated: December 10, 2026</p>
+    <p class="meta">VathiRajan V (SimpleAppWorks) · Governing jurisdiction: India</p>
   </div>
 </header>
 
@@ -158,17 +158,17 @@
     <h2>Privacy Policy</h2>
     <ol>
       <li><a href="#pp-1">Who we are</a></li>
-      <li><a href="#pp-2">Information we collect</a></li>
-      <li><a href="#pp-3">How we use this information</a></li>
-      <li><a href="#pp-4">Who we share information with</a></li>
-      <li><a href="#pp-5">Advertising and consent</a></li>
-      <li><a href="#pp-6">Data stored on your device</a></li>
-      <li><a href="#pp-7">App permissions</a></li>
-      <li><a href="#pp-8">Security</a></li>
-      <li><a href="#pp-9">Children's privacy</a></li>
-      <li><a href="#pp-10">Your choices and rights</a></li>
-      <li><a href="#pp-11">Changes to this policy</a></li>
-      <li><a href="#pp-12">Contact</a></li>
+      <li><a href="#pp-2">Information processed on your device</a></li>
+      <li><a href="#pp-3">Information collected by Google through the app</a></li>
+      <li><a href="#pp-4">Advertising and consent</a></li>
+      <li><a href="#pp-5">Purchases</a></li>
+      <li><a href="#pp-6">Other actions you choose</a></li>
+      <li><a href="#pp-7">Who receives information</a></li>
+      <li><a href="#pp-8">App permissions</a></li>
+      <li><a href="#pp-9">Security, retention and deletion</a></li>
+      <li><a href="#pp-10">Children, and your rights</a></li>
+      <li><a href="#pp-11">Contact</a></li>
+      <li><a href="#pp-12">Changes to this policy</a></li>
     </ol>
     <h2 style="margin-top:18px">Terms and Conditions</h2>
     <ol>
@@ -188,109 +188,80 @@
 
   <section class="doc-section">
     <h2 class="section-title">Privacy Policy</h2>
+    <p class="body-text">Thin Launcher (package <code>com.vathirajan.thinlauncher</code>) is a home-screen launcher for Android. This policy explains what information the app handles, where it goes, and the choices you have.</p>
 
     <h3 class="heading" id="pp-1">1. Who we are</h3>
-    <p class="body-text">
-      Thin Launcher ("we", "us", "our") is developed and operated by Simple App Works Ltd, with Vathirajan.v as
-      the app's developer. Thin Launcher is a minimal home-screen launcher app for Android. This Privacy Policy
-      explains what information the app collects, how it is used, who it is shared with, and the choices you
-      have. Thin Launcher does not require sign-up or an account anywhere in the app. By using the app, you
-      agree to this policy.
-    </p>
+    <p class="body-text">Thin Launcher is developed and provided by VathiRajan V, an individual developer publishing under the name SimpleAppWorks ("we", "us"). Contact details are in Section 11.</p>
 
-    <h3 class="heading" id="pp-2">2. Information we collect</h3>
-    <p class="body-text"><strong>Information you provide:</strong> none. There is no account, profile, or sign-in anywhere in the app.</p>
-    <p class="body-text"><strong>Information collected automatically:</strong></p>
+    <h3 class="heading" id="pp-2">2. Information processed on your device</h3>
+    <p class="body-text">The app has no account and no sign-in, and we run no server. The following is read or stored on your device. The app's own code does not send it to us.</p>
     <ul class="bullets">
-      <li>The list of apps installed on your device, read using Android's <code>QUERY_ALL_PACKAGES</code> permission. This is used only on your device, to let you pick which apps appear on your home screen ("Focus Apps"). It is never sent to us or anyone else.</li>
-      <li>Ads are shown by Google AdMob, which can collect device identifiers, the advertising ID, IP address and approximate location to show ads and, where permitted, personalized ads. On supported Android versions, AdMob also uses the Android Privacy Sandbox APIs (Topics, Attribution Reporting, and the Privacy Sandbox advertising ID) to select ad interest topics, measure ad conversions, and prevent fraud, as a more private alternative or complement to the classic advertising ID. See Section 5 below.</li>
-      <li>If you buy Ad-Free, Pro, or send a tip, the purchase is processed by Google Play Billing. We never see your payment card details — we only receive the product ID and purchase status, used to unlock the feature you paid for.</li>
+      <li><strong>Your apps.</strong> The app reads the names and package names of the apps you can launch, so that it can list, search and open them and let you choose your Focus Apps. It holds the <code>QUERY_ALL_PACKAGES</code> permission for this.</li>
+      <li><strong>Your settings.</strong> Your Focus Apps selection (stored as package names), colour theme, search preference, and whether you have completed setup and seen the home screen guide.</li>
+      <li><strong>Rating reminder.</strong> The number of times you have opened Settings, when you were last asked to rate the app, and whether you tapped the rate button.</li>
+      <li><strong>Purchases.</strong> The IDs of the upgrades you own, so they keep working offline.</li>
+      <li><strong>Search text.</strong> What you type in app search is used to filter your app list and is not saved.</li>
+    </ul>
+    <p class="body-text"><strong>Android backup.</strong> Newer versions of the app turn off Android's cloud backup. In versions where it is on, if backup is turned on for your device, the settings above may be copied to your Google Account and restored when you reinstall. Google handles those backups; we cannot access them. Some devices may also copy app data when you transfer directly to a new phone.</p>
+
+    <h3 class="heading" id="pp-3">3. Information collected by Google through the app</h3>
+    <p class="body-text">The app includes the Google Mobile Ads (AdMob) SDK and Google's User Messaging Platform (consent) SDK. They send data from your device to Google. According to <a class="link" href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's disclosure</a>, the AdMob SDK automatically collects and shares:</p>
+    <ul class="bullets">
+      <li><strong>IP address</strong>, which may be used to estimate your general location</li>
+      <li><strong>Product interactions</strong>, such as app launches, taps and video views</li>
+      <li><strong>Diagnostic information</strong>, such as crash logs, launch time, hang rate and energy usage</li>
+      <li><strong>Device and account identifiers</strong>, such as the Android advertising ID and app set ID</li>
+    </ul>
+    <p class="body-text">Google uses this for advertising, analytics and fraud prevention. See <a class="link" href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a class="link" href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
+    <p class="body-text">The advertising and consent SDKs start each time the app is opened, <strong>including if you have bought Ad-Free or Pro</strong>, so some data may still be sent to Google after a purchase.</p>
+
+    <h3 class="heading" id="pp-4">4. Advertising and consent</h3>
+    <p class="body-text">If you have not bought Ad-Free or Pro, the app shows native ads in Search and Settings, and offers an optional rewarded ad to unlock extra colour themes for a short time. Ad-Free and Pro users are not shown ads, and the app does not request ads for them.</p>
+    <p class="body-text">Where the law requires it, for example in the European Economic Area and the United Kingdom, you are shown Google's consent form. Where available, you can change your choice later from <strong>Privacy Options</strong> in the app's Settings.</p>
+    <p class="body-text">You can also reset or delete your advertising ID, or limit ad personalisation, in your device's Android settings.</p>
+
+    <h3 class="heading" id="pp-5">5. Purchases</h3>
+    <p class="body-text">Ad-Free, Pro and optional tips are processed by Google Play Billing. We do not see or store your payment card details. The app receives the product ID and purchase status from Google Play, uses them to unlock what you paid for, and stores the owned upgrade IDs on your device. As the seller, we may also see order information that Google Play makes available to developers.</p>
+
+    <h3 class="heading" id="pp-6">6. Other actions you choose</h3>
+    <ul class="bullets">
+      <li><strong>Contacting us.</strong> If you email us, we receive your email address and whatever you include, and use it to respond.</li>
+      <li><strong>Sharing the app</strong> opens your device's share menu with a message and a link. You choose where it goes.</li>
+      <li><strong>Rating the app</strong> opens Google Play.</li>
+      <li><strong>Opening another app or a link</strong> hands you over to that app or website, which has its own privacy practices.</li>
     </ul>
 
-    <h3 class="heading" id="pp-3">3. How we use this information</h3>
+    <h3 class="heading" id="pp-7">7. Who receives information</h3>
     <ul class="bullets">
-      <li>To let you choose which installed apps show on your home screen</li>
-      <li>To show ads and, where allowed, personalized ads</li>
-      <li>To unlock Ad-Free or Pro features after a purchase, and to restore them if you reinstall the app</li>
+      <li><strong>Google (AdMob and User Messaging Platform):</strong> the data in Section 3, for ads, consent, analytics and fraud prevention.</li>
+      <li><strong>Google (Play Billing):</strong> purchase processing.</li>
+    </ul>
+    <p class="body-text">We do not sell your information for money. The app contains no separate analytics or crash-reporting SDK of ours.</p>
+
+    <h3 class="heading" id="pp-8">8. App permissions</h3>
+    <ul class="bullets">
+      <li><strong>Query all packages:</strong> to list and open your installed apps.</li>
+      <li><strong>Internet and network state:</strong> used for ads, consent and purchases.</li>
+      <li><strong>Vibrate:</strong> tap feedback.</li>
+      <li><strong>Google Play billing:</strong> in-app purchases.</li>
+      <li><strong>Advertising ID and Android ad services (ad ID, attribution, topics):</strong> added for Google AdMob, to show and measure ads.</li>
+      <li><strong>Wake lock and foreground service:</strong> added by included libraries; no Thin Launcher feature uses them directly.</li>
     </ul>
 
-    <h3 class="heading" id="pp-4">4. Who we share information with</h3>
-    <ul class="bullets">
-      <li><strong>Google AdMob:</strong> shows ads in the app and processes the advertising data described above under its own privacy policy: <a class="link" href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
-      <li><strong>Google Play:</strong> processes your purchase. We do not receive or store your payment details.</li>
-    </ul>
-    <p class="body-text">We do not sell your personal information. Thin Launcher has no backend server and no analytics SDK — we do not otherwise collect, store, or share your data.</p>
+    <h3 class="heading" id="pp-9">9. Security, retention and deletion</h3>
+    <p class="body-text">Data sent by the Google Mobile Ads SDK is encrypted in transit using TLS. Settings stored on your device are protected by Android's app sandbox.</p>
+    <p class="body-text">Stored settings remain until you clear the app's storage or uninstall it. Backups made by versions of the app with cloud backup on may remain in your Google Account until Google deletes them; you can manage them there. Data held by Google is retained under Google's policies.</p>
 
-    <h3 class="heading" id="pp-5">5. Advertising and consent</h3>
-    <p class="body-text">
-      The app shows ads through Google AdMob to users who have not purchased Ad-Free or Pro. Where the law
-      requires it (for example in the European Economic Area and the United Kingdom), you will be asked for
-      consent before personalized ads are shown, using Google's consent form (via Google's User Messaging
-      Platform); you can revisit this choice at any time from Settings. Buying Ad-Free or Pro removes ads
-      entirely and stops the app from requesting further advertising data.
-    </p>
+    <h3 class="heading" id="pp-10">10. Children, and your rights</h3>
+    <p class="body-text">Thin Launcher is not directed at children under 13 (or the minimum age where you live).</p>
+    <p class="body-text">Depending on where you live (for example under the GDPR, UK GDPR, CCPA or India's DPDP Act), you may have rights to access, correct, delete or object to the processing of your personal data. Contact us to use them. We hold no account or server record about you; for data Google collected, you can also use Google's privacy controls.</p>
 
-    <h3 class="heading" id="pp-6">6. Data stored on your device</h3>
-    <p class="body-text">
-      Your Focus Apps selection, colour theme, search preference, and a local record of what you've purchased
-      are stored only on your device (not on any server of ours, and not tied to an account). We have no way to
-      access, change, or delete this data remotely. Uninstalling the app removes it.
-    </p>
+    <h3 class="heading" id="pp-11">11. Contact</h3>
+    <p class="contact-block">VathiRajan V (SimpleAppWorks), India</p>
+    <p class="contact-block">Email: simpleappworksltd@gmail.com</p>
 
-    <h3 class="heading" id="pp-7">7. App permissions</h3>
-    <p class="body-text">Depending on your device, the installed app may request:</p>
-    <ul class="bullets">
-      <li><strong>Query all apps:</strong> to list your installed apps so you can pick your Focus Apps (used on-device only, as above).</li>
-      <li><strong>Internet:</strong> required to load ads and verify purchases.</li>
-      <li><strong>Vibrate:</strong> for tap feedback.</li>
-      <li><strong>Advertising ID and Android Privacy Sandbox access</strong> (AD_ID, Topics, Attribution Reporting): used by Google AdMob to show ads, measure ad performance, and, where you've consented, personalize ads.</li>
-      <li>A small number of other permissions (such as network-state checks, wake-lock, or foreground-service access) are included by the ad or billing libraries the app uses, and are not actively used by any Thin Launcher feature on its own.</li>
-    </ul>
-
-    <h3 class="heading" id="pp-8">8. Security</h3>
-    <p class="body-text">
-      Because Thin Launcher has no account and no server, there is no central store of your personal data for
-      us to protect or that could be breached. Data on your device is protected by your device's own operating
-      system and storage security. Data sent to Google AdMob and Google Play for ads and purchases is
-      transmitted using industry-standard encryption (HTTPS/TLS).
-    </p>
-
-    <h3 class="heading" id="pp-9">9. Children's privacy</h3>
-    <p class="body-text">
-      Thin Launcher is a general-audience app and is not directed at or marketed to children. We do not
-      knowingly collect personal information from anyone under 13 (or the equivalent minimum age in your
-      jurisdiction), in line with COPPA (US) and equivalent children's privacy laws.
-    </p>
-
-    <h3 class="heading" id="pp-10">10. Your choices and rights</h3>
-    <ul class="bullets">
-      <li>Revoke any device permission at any time from your system settings. Setting Thin Launcher as your default home launcher can be undone at any time from your device's Home app settings.</li>
-      <li>Uninstall the app to remove all locally stored data.</li>
-      <li>Manage AdMob's advertising data use through your device's ad settings (e.g. "Reset advertising ID" / "Opt out of ad personalization" on Android).</li>
-    </ul>
-    <p class="body-text">
-      Depending on where you live, you may have additional rights under local privacy laws, such as the GDPR,
-      the UK GDPR, or the CCPA — including the right to access, correct, delete, or object to the processing of
-      your personal data. We do not sell your personal information. To use these rights, contact us using the
-      details in Section 12 below — though since we hold no personal data tied to you on any server, there is
-      typically nothing for us to provide, correct, or delete on our end; requests relating to data collected
-      directly by Google AdMob should be directed to Google, and applicable ad opt-outs can be exercised through
-      your device's ad settings as described above.
-    </p>
-
-    <h3 class="heading" id="pp-11">11. Changes to this policy</h3>
-    <p class="body-text">
-      We may update this policy from time to time. We will change the "Last updated" date above when we do. If
-      the changes are significant, we will tell you in the app.
-    </p>
-
-    <h3 class="heading" id="pp-12">12. Contact</h3>
-    <p class="contact-block">
-      Company: Simple App Works Ltd<br />
-      Developer: Vathirajan.v<br />
-      Email: <a class="link" href="mailto:simpleappworksltd@gmail.com">simpleappworksltd@gmail.com</a><br />
-      Jurisdiction: India
-    </p>
+    <h3 class="heading" id="pp-12">12. Changes to this policy</h3>
+    <p class="body-text">We may update this policy. When we do, we will change the "Last updated" date above.</p>
   </section>
 
   <section class="doc-section">
@@ -302,7 +273,7 @@
       not agree, please do not use the app.
     </p>
     <p class="body-text">
-      Simple App Works Ltd commits to offering Thin Launcher and its in-app purchases in compliance with
+      VathiRajan V (SimpleAppWorks) commits to offering Thin Launcher and its in-app purchases in compliance with
       applicable consumer-protection and e-commerce laws in the regions where the app is distributed, including
       the EU Consumer Rights Directive and equivalent UK consumer protection law, where applicable.
     </p>
@@ -327,8 +298,8 @@
 
     <h3 class="heading" id="tc-4">4. Intellectual property</h3>
     <p class="body-text">
-      The app design, colour themes, branding, and software within Thin Launcher are owned by Simple App Works
-      Ltd or used under license, and are protected by applicable intellectual property laws. You may use the
+      The app design, colour themes, branding, and software within Thin Launcher are owned by VathiRajan
+      V (SimpleAppWorks) or used under license, and are protected by applicable intellectual property laws. You may use the
       app for personal, non-commercial purposes only.
     </p>
 
@@ -343,7 +314,7 @@
     <p class="body-text">
       Thin Launcher offers optional one-time, non-subscription purchases: "Ad-Free" (removes ads), "Pro"
       (raises the home-screen app limit to 11 and unlocks additional colour themes), and optional support
-      "tips" in a few fixed amounts. All payments are processed by Google Play, not by Simple App Works Ltd
+      "tips" in a few fixed amounts. All payments are processed by Google Play, not by VathiRajan V (SimpleAppWorks)
       directly, and are subject to Google's own payment terms, refund policies, and purchase-history tools.
       "Ad-Free" and "Pro" are one-time purchases that apply to the store account they were purchased on; you
       can restore them using the "Restore purchases" option in Settings if you reinstall the app or switch
@@ -362,7 +333,7 @@
 
     <h3 class="heading" id="tc-8">8. Limitation of liability</h3>
     <p class="body-text">
-      To the fullest extent permitted by applicable law, Simple App Works Ltd shall not be liable for any
+      To the fullest extent permitted by applicable law, VathiRajan V (SimpleAppWorks) shall not be liable for any
       indirect, incidental, special, or consequential damages arising out of or related to your use of, or
       inability to use, Thin Launcher.
     </p>
@@ -383,7 +354,7 @@
 
     <h3 class="heading" id="tc-11">11. Contact</h3>
     <p class="body-text">
-      Questions about these Terms can be directed to Simple App Works Ltd at the contact details in Section 12
+      Questions about these Terms can be directed to VathiRajan V (SimpleAppWorks) at the contact details in Section 11
       of the Privacy Policy above.
     </p>
   </section>
